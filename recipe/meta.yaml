@@ -3,7 +3,7 @@
 
 package:
   name: r-multimode
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 55f2f0e5da1708f9e8947e2ed820c330565c9ec574f1c8418bf50aadf131ab63
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
